@@ -1,0 +1,98 @@
+{
+  "robotBaseWorld": {
+    "position": [
+      0.1395,
+      0.7165,
+      -0.1195
+    ],
+    "rotationAxes": "X_w=y_r, Y_w=z_r, Z_w=x_r"
+  },
+  "stationsRobotMm": {
+    "boardCenter": [
+      -50.5,
+      365.5,
+      132.0
+    ],
+    "boardArrayOrigin": [
+      -10.0,
+      294.0,
+      142.0
+    ],
+    "tcpNeedleTip": [
+      -103.5,
+      434.9,
+      157.9
+    ],
+    "palletPickPos": [
+      71.0,
+      -281.4,
+      136.0
+    ],
+    "chuteDropPos": [
+      71.3,
+      -405.0,
+      212.0
+    ],
+    "palletPlaceOrigin": [
+      144.0,
+      -336.0,
+      136.0
+    ],
+    "cylinderPickOrigin": [
+      224.5,
+      404.2,
+      178.0
+    ],
+    "cylinderStrokeMm": 180.0,
+    "toolRackSlots": {
+      "gripper": [-304.7, 285.0, 283.6],
+      "glue_pen": [-304.7, 385.0, 283.6],
+      "suction": [-304.7, 485.0, 283.6],
+      "drill": [412.4, -130.0, 241.6]
+    },
+    "tableSurfaceZ": -12.0
+  },
+  "stationsWorldM": {
+    "boardBounds": [
+      [
+        0.3744,
+        0.8365,
+        -0.295
+      ],
+      [
+        0.7744,
+        0.8485,
+        -0.045
+      ]
+    ],
+    "needleTip": [
+      0.5744,
+      0.8744,
+      -0.223
+    ],
+    "palletTableBounds": [
+      [
+        -0.3055,
+        0.8365,
+        0.0065
+      ],
+      [
+        -0.1355,
+        0.8445,
+        0.0815
+      ]
+    ],
+    "chuteBounds": [
+      [
+        -0.3448,
+        0.7933,
+        -0.0635
+      ],
+      [
+        -0.0869,
+        0.9722,
+        -0.0335
+      ]
+    ]
+  }
+}

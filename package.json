@@ -1,0 +1,52 @@
+{
+  "name": "abb-virtual-lab",
+  "version": "1.0.0",
+  "description": "ABB IRB 120 虚拟仿真实验平台：浏览器端 6 轴运动学、RAPID 子集解释器、拟真示教器与 AI 助教",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:single": "tsc --noEmit && vite build --mode singlefile",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "abb",
+    "irb120",
+    "robot",
+    "simulation",
+    "rapid",
+    "flexpendant",
+    "three.js",
+    "education",
+    "virtual-lab"
+  ],
+  "author": "f62t6gz9mr",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.20.4",
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/lint": "^6.9.8",
+    "@codemirror/search": "^6.7.3",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.5",
+    "@lezer/highlight": "^1.2.5",
+    "@types/three": "^0.188.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "draco3dgltf": "^1.5.9",
+    "occt-import-js": "^0.0.23",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/f62t6gz9mr/abb-virtual-lab.git"
+  }
+}

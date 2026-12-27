@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+dist/
+dist-single/
+cad/
+scripts/pipeline/*.glb
+scripts/pipeline/*.backup.json
+scripts/qa_*.png
+scripts/qa/
+scripts/test_*.png
+scripts/workstation_*.glb
+scripts/pipeline/workstation_*.glb
+scripts/raw_nodes.json
+scripts/pipeline/raw_nodes.json
+.DS_Store
